@@ -1,17 +1,7 @@
-# Build directories
 build/
 cmake-build-*/
-
-# Compiled files
+.vscode/
 *.o
-*.obj
-*.exe
-*.out
-*.dll
-*.so
 *.a
-*.lib
-
-# Temporary files
-*.tmp
-*.log
+*.so
+*.out

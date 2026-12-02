@@ -1,15 +1,25 @@
-# C++ Prep
+# C++ Journey
 
-My practical C++ learning repository.
+My journey of learning modern C++ and preparing
+for a Junior C++ Developer position.
 
-## Goal
+## Environment
 
-Prepare for a Junior C++ Developer position by studying modern C++,
-memory management, OOP, STL, software design and debugging.
+- OS: Ubuntu
+- IDE: VS Code
+- Compiler: GCC
+- Standard: C++17
+- Build system: CMake
 
-## Approach
+## Progress
 
-- Learn step by step.
-- Write practical exercises.
-- Build small projects.
-- Track progress with Git commits.
+- [ ] C++ Basics
+- [ ] Pointers and Memory
+- [ ] OOP
+- [ ] RAII
+- [ ] STL
+- [ ] Templates
+- [ ] CMake and Testing
+- [ ] Architecture and SOLID
+- [ ] Telemetry Project
+- [ ] MCP and AI
